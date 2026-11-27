@@ -16,6 +16,10 @@ solidcraft-dev のメモリ索引。1 メモリ 1 ファイル、ここには 1 
 - [質問は最後にまとめる](feedback_questions_at_end.md) — 推奨案で進め、確認事項は報告の最後に一覧で。取り返しのつかない操作と公開操作は先に確認
 - [日本語の文体](feedback_japanese_style.md) — 翻訳調にしない。読点を減らす、主語と補足を削る、短い項目は体言止め
 
+## feedback（solidcraft）
+
+- [スクリーンショットは solidcraft-dev に置く](feedback_screenshots_in_dev_repo.md) — `screenshots/pr-<N>/` にコミットし、SHA の raw URL で参照する。fork には置かない
+
 ## project
 
 （まだ無い）
