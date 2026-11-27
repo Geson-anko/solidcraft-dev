@@ -176,15 +176,6 @@
     "additionalDirectories": [
       "/tmp",
       "solidcraft/.claude/worktrees/**"
-    ],
-    "ask": [
-      "Bash(git push:*)",
-      "Bash(gh pr create:*)",
-      "Bash(gh pr edit:*)",
-      "Bash(gh pr ready:*)",
-      "Bash(gh pr comment:*)",
-      "Bash(gh issue comment:*)",
-      "Bash(gh pr review:*)"
     ]
   },
   "hooks": {
