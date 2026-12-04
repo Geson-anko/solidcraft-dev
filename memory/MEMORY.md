@@ -22,4 +22,4 @@ solidcraft-dev のメモリ索引。1 メモリ 1 ファイル、ここには 1 
 
 ## project
 
-（まだ無い）
+- [docs/design/ はメンテナが判断する](project_design_docs_are_maintainer_owned.md) — 設計資料（デザインボードの写し）は機能の PR で書き換えない。ずれは PR 本文で触れる
