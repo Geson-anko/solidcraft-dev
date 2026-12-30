@@ -19,6 +19,7 @@ solidcraft-dev のメモリ索引。1 メモリ 1 ファイル、ここには 1 
 ## feedback（solidcraft）
 
 - [スクリーンショットは solidcraft-dev に置く](feedback_screenshots_in_dev_repo.md) — `screenshots/pr-<N>/` にコミットし、SHA の raw URL で参照する。fork には置かない
+- [ビルド結果は /Volumes/Data に](feedback_build_output_on_data_volume.md) — `CARGO_TARGET_DIR=/Volumes/Data/solidcraft-target`。メインディスクに target/ を作らない（満杯で全停止した）
 
 ## project
 
