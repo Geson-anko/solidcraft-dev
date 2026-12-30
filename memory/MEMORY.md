@@ -19,8 +19,12 @@ solidcraft-dev のメモリ索引。1 メモリ 1 ファイル、ここには 1 
 ## feedback（solidcraft）
 
 - [スクリーンショットは solidcraft-dev に置く](feedback_screenshots_in_dev_repo.md) — `screenshots/pr-<N>/` にコミットし、SHA の raw URL で参照する。fork には置かない
-- [ビルド結果は /Volumes/Data に](feedback_build_output_on_data_volume.md) — `CARGO_TARGET_DIR=/Volumes/Data/solidcraft-target`。メインディスクに target/ を作らない（満杯で全停止した）
+- [ビルド結果は /Volumes/Data に](feedback_build_output_on_data_volume.md) — (macOS。Linux 機は `~/hdd`) `CARGO_TARGET_DIR=/Volumes/Data/solidcraft-target`。メインディスクに target/ を作らない（満杯で全停止した）
 
 ## project
 
 - [docs/design/ はメンテナが判断する](project_design_docs_are_maintainer_owned.md) — 設計資料（デザインボードの写し）は機能の PR で書き換えない。ずれは PR 本文で触れる
+
+## reference
+
+- [Linux 開発機の GUI 手順](reference_linux_gui_dev.md) — 出力先は `~/hdd`、control channel と `.claude/scripts/sc-control.py` で操作・撮影
